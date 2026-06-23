@@ -1,13 +1,13 @@
 # ioc-enricher
 
-[![CI](https://github.com/your-user/ioc-enricher/actions/workflows/ci.yml/badge.svg)](https://github.com/your-user/ioc-enricher/actions/workflows/ci.yml)
+[![CI](https://github.com/ThQMS/Ioc-enricher/actions/workflows/ci.yml/badge.svg)](https://github.com/ThQMS/Ioc-enricher/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
 [![Code style: ruff](https://img.shields.io/badge/style-ruff-261230.svg)](https://github.com/astral-sh/ruff)
 
 > 🎓 **Projeto de estudo** (pós-graduação em Blue Team). Construído com qualidade
 > de produção — arquitetura limpa, tipagem estrita e CI — mas destinado a uso
-> educacional. Substitua `your-user` pelos seus dados do GitHub ao publicar.
+> educacional.
 
 ## Overview
 

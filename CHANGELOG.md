@@ -26,5 +26,5 @@ projeto adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 - Quality gate: `ruff format`, `ruff` (lint), `mypy --strict`, `pytest` (75
   testes) e empacotamento com Docker.
 
-[Unreleased]: https://github.com/your-user/ioc-enricher/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/your-user/ioc-enricher/releases/tag/v1.0.0
+[Unreleased]: https://github.com/ThQMS/Ioc-enricher/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/ThQMS/Ioc-enricher/releases/tag/v1.0.0

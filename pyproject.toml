@@ -37,12 +37,11 @@ dev = [
     "mypy",
 ]
 
-# NOTE: replace "your-user" with your GitHub username once the repo is pushed.
 [project.urls]
-Homepage = "https://github.com/your-user/ioc-enricher"
-Repository = "https://github.com/your-user/ioc-enricher"
-Issues = "https://github.com/your-user/ioc-enricher/issues"
-Changelog = "https://github.com/your-user/ioc-enricher/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/ThQMS/Ioc-enricher"
+Repository = "https://github.com/ThQMS/Ioc-enricher"
+Issues = "https://github.com/ThQMS/Ioc-enricher/issues"
+Changelog = "https://github.com/ThQMS/Ioc-enricher/blob/main/CHANGELOG.md"
 
 [project.scripts]
 ioc-enricher = "ioc_enricher.presentation.cli.commands:cli"
