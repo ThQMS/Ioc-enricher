@@ -8,8 +8,8 @@ Team), mas contribuições e sugestões são bem-vindas.
 Requer Python 3.11+.
 
 ```bash
-git clone https://github.com/your-user/ioc-enricher.git
-cd ioc-enricher
+git clone https://github.com/ThQMS/Ioc-enricher.git
+cd Ioc-enricher
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
 cp .env.example .env        # opcional: adicione suas API keys
